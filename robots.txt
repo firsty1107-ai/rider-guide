@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://firsty1107-ai.github.io/rider-guide/sitemap.xml
